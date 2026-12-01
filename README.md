@@ -1,5 +1,7 @@
 # RepoVerse Engine
 
+[![CI](https://github.com/lutfiEmre/repoverse-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/lutfiEmre/repoverse-engine/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
+
 Map a codebase into a dependency graph — offline, with no account, database or
 upload. This is the open-source core of **[RepoVerse](https://repoverse.online)**,
 the engine that turns a repository into files, symbols and import edges before
